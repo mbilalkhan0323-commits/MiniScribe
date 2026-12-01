@@ -1,0 +1,114 @@
+code,description
+E11.9,Type 2 diabetes mellitus without complications
+I10,Essential (primary) hypertension
+J09.X1,Influenza due to identified novel influenza A virus with pneumonia
+J09.X2,Influenza due to identified novel influenza A virus with other respiratory manifestations
+J09.X3,Influenza due to identified novel influenza A virus with gastrointestinal manifestations
+J09.X9,Influenza due to identified novel influenza A virus with other manifestations
+J10.00,Influenza due to other identified influenza virus with unspecified type of pneumonia
+J10.01,Influenza due to other identified influenza virus with the same other identified influenza virus pneumonia
+J10.08,Influenza due to other identified influenza virus with other specified pneumonia
+J10.1,Influenza due to other identified influenza virus with other respiratory manifestations
+J10.2,Influenza due to other identified influenza virus with gastrointestinal manifestations
+J10.81,Influenza due to other identified influenza virus with encephalopathy
+J10.82,Influenza due to other identified influenza virus with myocarditis
+J10.83,Influenza due to other identified influenza virus with otitis media
+J10.89,Influenza due to other identified influenza virus with other manifestations
+J11.00,Influenza due to unidentified influenza virus with unspecified type of pneumonia
+J11.08,Influenza due to unidentified influenza virus with specified pneumonia
+J11.1,Influenza due to unidentified influenza virus with other respiratory manifestations
+J11.2,Influenza due to unidentified influenza virus with gastrointestinal manifestations
+J11.81,Influenza due to unidentified influenza virus with encephalopathy
+J11.82,Influenza due to unidentified influenza virus with myocarditis
+J11.83,Influenza due to unidentified influenza virus with otitis media
+J18.0,"Bronchopneumonia, unspecified organism"
+J18.1,"Lobar pneumonia, unspecified organism"
+J18.2,"Hypostatic pneumonia, unspecified organism"
+J18.8,"Other pneumonia, unspecified organism"
+J18.9,"Pneumonia, unspecified organism"
+J20.0,Acute bronchitis due to Mycoplasma pneumoniae
+J20.1,Acute bronchitis due to Hemophilus influenzae
+J20.2,Acute bronchitis due to streptococcus
+J20.3,Acute bronchitis due to coxsackievirus
+J20.4,Acute bronchitis due to parainfluenza virus
+J20.5,Acute bronchitis due to respiratory syncytial virus
+J20.6,Acute bronchitis due to rhinovirus
+J20.7,Acute bronchitis due to echovirus
+J20.8,Acute bronchitis due to other specified organisms
+J20.9,"Acute bronchitis, unspecified"
+J40,"Bronchitis, not specified as acute or chronic"
+J41.0,Simple chronic bronchitis
+J41.1,Mucopurulent chronic bronchitis
+J41.8,Mixed simple and mucopurulent chronic bronchitis
+J42,Unspecified chronic bronchitis
+J45.20,"Mild intermittent asthma, uncomplicated"
+J45.21,Mild intermittent asthma with (acute) exacerbation
+J45.22,Mild intermittent asthma with status asthmaticus
+J45.30,"Mild persistent asthma, uncomplicated"
+J45.31,Mild persistent asthma with (acute) exacerbation
+M54.50,"Low back pain, unspecified"
+M54.51,Vertebrogenic low back pain
+M54.59,Other low back pain
+R05.9,"Cough, unspecified"
+R07.1,Chest pain on breathing
+R07.89,Other chest pain
+R07.9,"Chest pain, unspecified"
+R10.10,"Upper abdominal pain, unspecified"
+R10.30,"Lower abdominal pain, unspecified"
+R10.84,Generalized abdominal pain
+R10.85,Abdominal pain of multiple sites
+R10.9,Unspecified abdominal pain
+R11.0,Nausea
+R11.10,"Vomiting, unspecified"
+R11.11,Vomiting without nausea
+R11.12,Projectile vomiting
+R11.13,Vomiting of fecal matter
+R11.14,Bilious vomiting
+R11.15,Cyclical vomiting syndrome unrelated to migraine
+R11.2,"Nausea with vomiting, unspecified"
+R42,Dizziness and giddiness
+R50.2,Drug induced fever
+R50.81,Fever presenting with conditions classified elsewhere
+R50.82,Postprocedural fever
+R50.83,Postvaccination fever
+R50.9,"Fever, unspecified"
+R51.0,"Headache with orthostatic component, not elsewhere classified"
+R51.9,"Headache, unspecified"
+R53.0,Neoplastic (malignant) related fatigue
+R53.82,"Chronic fatigue, unspecified"
+R53.83,Other fatigue
+S42.001A,"Fracture of unspecified part of right clavicle, initial encounter for closed fracture"
+S42.002A,"Fracture of unspecified part of left clavicle, initial encounter for closed fracture"
+S42.009A,"Fracture of unspecified part of unspecified clavicle, initial encounter for closed fracture"
+S42.011A,"Anterior displaced fracture of sternal end of right clavicle, initial encounter for closed fracture"
+S42.012A,"Anterior displaced fracture of sternal end of left clavicle, initial encounter for closed fracture"
+S42.013A,"Anterior displaced fracture of sternal end of unspecified clavicle, initial encounter for closed fracture"
+S42.014A,"Posterior displaced fracture of sternal end of right clavicle, initial encounter for closed fracture"
+S52.001A,"Unspecified fracture of upper end of right ulna, initial encounter for closed fracture"
+S52.002A,"Unspecified fracture of upper end of left ulna, initial encounter for closed fracture"
+S52.009A,"Unspecified fracture of upper end of unspecified ulna, initial encounter for closed fracture"
+S52.011A,"Torus fracture of upper end of right ulna, initial encounter for closed fracture"
+S52.012A,"Torus fracture of upper end of left ulna, initial encounter for closed fracture"
+S52.019A,"Torus fracture of upper end of unspecified ulna, initial encounter for closed fracture"
+S52.021A,"Displaced fracture of olecranon process without intraarticular extension of right ulna, initial encounter for closed fracture"
+S72.001A,"Fracture of unspecified part of neck of right femur, initial encounter for closed fracture"
+S72.002A,"Fracture of unspecified part of neck of left femur, initial encounter for closed fracture"
+S72.009A,"Fracture of unspecified part of neck of unspecified femur, initial encounter for closed fracture"
+S72.011A,"Unspecified intracapsular fracture of right femur, initial encounter for closed fracture"
+S72.012A,"Unspecified intracapsular fracture of left femur, initial encounter for closed fracture"
+S72.019A,"Unspecified intracapsular fracture of unspecified femur, initial encounter for closed fracture"
+S72.021A,"Displaced fracture of epiphysis (separation) (upper) of right femur, initial encounter for closed fracture"
+S82.101A,"Unspecified fracture of upper end of right tibia, initial encounter for closed fracture"
+S82.102A,"Unspecified fracture of upper end of left tibia, initial encounter for closed fracture"
+S82.109A,"Unspecified fracture of upper end of unspecified tibia, initial encounter for closed fracture"
+S82.111A,"Displaced fracture of right tibial spine, initial encounter for closed fracture"
+S82.112A,"Displaced fracture of left tibial spine, initial encounter for closed fracture"
+S82.113A,"Displaced fracture of unspecified tibial spine, initial encounter for closed fracture"
+S82.114A,"Nondisplaced fracture of right tibial spine, initial encounter for closed fracture"
+S92.001A,"Unspecified fracture of right calcaneus, initial encounter for closed fracture"
+S92.002A,"Unspecified fracture of left calcaneus, initial encounter for closed fracture"
+S92.009A,"Unspecified fracture of unspecified calcaneus, initial encounter for closed fracture"
+S92.011A,"Displaced fracture of body of right calcaneus, initial encounter for closed fracture"
+S92.012A,"Displaced fracture of body of left calcaneus, initial encounter for closed fracture"
+S92.013A,"Displaced fracture of body of unspecified calcaneus, initial encounter for closed fracture"
+S92.014A,"Nondisplaced fracture of body of right calcaneus, initial encounter for closed fracture"
