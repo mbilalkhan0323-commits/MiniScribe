@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniScribe | AI Medical Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">M</span>
+            <span>MiniScribe</span>
+        </div>
+        <div class="status">
+            <span class="status-dot"></span>
+            Local AI System
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <span class="tag">AI-POWERED MEDICAL DOCUMENTATION</span>
+            <h1>Turn Conversations into<br><span>Structured SOAP Notes.</span></h1>
+            <p>Convert doctor-patient conversations into organized medical notes and ICD-10 code candidates.</p>
+        </section>
+
+        <section class="workspace">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Patient Transcript</h2>
+                    <p>Enter a synthetic doctor-patient conversation below.</p>
+                </div>
+                <span class="step-label">STEP 01</span>
+            </div>
+
+            <textarea id="transcript" placeholder="Patient: I have a headache since yesterday.
+Doctor: Your temperature is normal.
+Doctor: My assessment is mild headache.
+Doctor: Drink plenty of water and rest."></textarea>
+
+            <div class="action-row">
+    <span class="privacy-note">Your transcript is processed locally.</span>
+
+    <div class="button-group">
+        <button id="clearBtn" onclick="clearTranscript()">
+            Clear Transcript
+        </button>
+
+        <button id="generateBtn" onclick="generateNotes()">
+            Generate SOAP Notes →
+        </button>
+    </div>
+</div>
+            <p id="errorMessage" class="error-message"></p>
+
+            <section id="results" class="results hidden">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Generated SOAP Notes</h2>
+                        <p>Information extracted from the transcript.</p>
+                    </div>
+                    <span class="success-label">Generated</span>
+                </div>
+
+                <div class="soap-grid">
+                    <article class="result-card">
+                        <h3>Subjective</h3>
+                        <p id="subjective"></p>
+                    </article>
+
+                    <article class="result-card">
+                        <h3>Objective</h3>
+                        <p id="objective"></p>
+                    </article>
+
+                    <article class="result-card">
+                        <h3>Assessment</h3>
+                        <p id="assessment"></p>
+                    </article>
+
+                    <article class="result-card">
+                        <h3>Plan</h3>
+                        <p id="plan"></p>
+                    </article>
+                </div>
+
+                <div class="result-card diagnoses-card">
+                    <h3>Diagnoses</h3>
+                    <div id="diagnoses"></div>
+                </div>
+
+                <div class="section-heading icd-heading">
+                    <div>
+                        <h2>ICD-10 Candidates</h2>
+                        <p>Possible matching codes retrieved from the dataset.</p>
+                    </div>
+                    <span class="step-label">STEP 02</span>
+                </div>
+
+                <div id="icdResults"></div>
+
+                <div class="notice" id="notice"></div>
+
+            </section>
+        </section>
+
+        <footer>
+            <p>MiniScribe · Educational Prototype · Synthetic Data Only</p>
+            <p>Not intended for real clinical use.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

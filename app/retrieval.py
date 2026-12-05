@@ -102,19 +102,44 @@ RECORDS, BM25_INDEX, DOCUMENT_VECTORS = build_index()
 
 def matches_query_intent(query: str, record: dict) -> bool:
     """
-    Avoid returning a related-looking but incorrect body part.
+    Reject candidates with a mismatched body part or condition.
+    This is a basic safety filter, not clinical code validation.
     """
     query_lower = query.lower()
     description = record["description"].lower()
 
-    if "ankle fracture" in query_lower:
-        return (
-            "ankle" in description
-            or "malleolus" in description
-        )
+    # Pain diagnoses must not return fracture codes.
+    if "pain" in query_lower and "fracture" in description:
+        return False
+
+    # Body-part matching for common pain queries.
+    body_parts = {
+        "shoulder": ["shoulder", "clavicle"],
+        "wrist": ["wrist"],
+        "calf": ["calf"],
+        "leg": ["leg", "tibia", "fibula"],
+        "ankle": ["ankle", "malleolus"],
+        "foot": ["foot", "calcaneus"],
+        "chest": ["chest"],
+        "back": ["back", "lumbar", "vertebrogenic"],
+        "head": ["head", "headache"],
+        "abdomen": ["abdominal", "abdomen"],
+    }
+
+    requested_part = None
+
+    for part in body_parts:
+        if part in query_lower:
+            requested_part = part
+            break
+
+    if requested_part:
+        allowed_terms = body_parts[requested_part]
+
+        if not any(term in description for term in allowed_terms):
+            return False
 
     return True
-
 
 def search_icd10(query: str, top_k: int = 5):
     if not query.strip() or not RECORDS:

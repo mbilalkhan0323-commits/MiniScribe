@@ -1,0 +1,388 @@
+/* ===== MINISCRIBE COMPLETE DARK THEME ===== */
+
+:root {
+    --primary: #3b82f6;
+    --primary-dark: #2563eb;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --background: #080b12;
+    --surface: #0d121c;
+    --card: #111925;
+    --border: #252d3b;
+    --success: #22c55e;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar {
+    width: 100%;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #f8fafc;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo-icon {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--primary);
+    color: white;
+    border-radius: 10px;
+}
+
+.status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    background: var(--success);
+    border-radius: 50%;
+}
+
+/* ===== MAIN CONTAINER ===== */
+
+.container {
+    width: 84%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero {
+    padding: 75px 0 55px;
+    text-align: center;
+}
+
+.tag {
+    display: inline-block;
+    padding: 7px 14px;
+    margin-bottom: 20px;
+    background: #172554;
+    color: #60a5fa;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.hero h1 {
+    color: #f8fafc;
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #60a5fa;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+/* ===== WORKSPACE ===== */
+
+.workspace {
+    padding: 35px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    color: #f8fafc;
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.step-label {
+    padding: 7px 12px;
+    background: #172554;
+    color: #60a5fa;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* ===== TEXTAREA ===== */
+
+textarea {
+    width: 100%;
+    min-height: 190px;
+    padding: 18px;
+    resize: vertical;
+    background: #080d16;
+    color: #f1f5f9;
+    border: 1px solid #303b4d;
+    border-radius: 12px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.7;
+    transition: border-color 0.2s;
+}
+
+textarea::placeholder {
+    color: #64748b;
+}
+
+textarea:focus {
+    border-color: var(--primary);
+}
+
+/* ===== ACTION BUTTON ===== */
+
+.action-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.privacy-note {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+button {
+    padding: 13px 22px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.error-message {
+    margin-top: 12px;
+    color: #f87171;
+    font-size: 14px;
+}
+
+/* ===== RESULTS ===== */
+
+.results {
+    margin-top: 45px;
+    padding-top: 35px;
+    border-top: 1px solid var(--border);
+}
+
+.hidden {
+    display: none;
+}
+
+.success-label {
+    padding: 7px 12px;
+    background: #123321;
+    color: #4ade80;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* ===== SOAP GRID ===== */
+
+.soap-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.result-card {
+    padding: 22px;
+    background: var(--card);
+    border: 1px solid #293548;
+    border-radius: 12px;
+    min-width: 0;
+}
+
+.result-card h3 {
+    color: #60a5fa;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.result-card p {
+    color: #cbd5e1;
+    font-size: 14px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.diagnoses-card {
+    margin-top: 16px;
+}
+
+.diagnosis-tag {
+    display: inline-block;
+    padding: 7px 12px;
+    margin: 4px;
+    background: #172554;
+    color: #93c5fd;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+/* ===== ICD-10 RESULTS ===== */
+
+.icd-heading {
+    margin-top: 38px;
+}
+
+.icd-card {
+    padding: 20px;
+    margin-bottom: 12px;
+    background: var(--card);
+    border: 1px solid #293548;
+    border-radius: 12px;
+}
+
+.icd-card h3 {
+    color: #f8fafc;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.icd-card p {
+    color: #cbd5e1;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.icd-code {
+    display: inline-block;
+    padding: 5px 10px;
+    background: #172554;
+    color: #93c5fd;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.notice {
+    margin-top: 20px;
+    padding: 15px;
+    background: #2b1d0c;
+    border: 1px solid #754516;
+    border-radius: 9px;
+    color: #fbbf24;
+    font-size: 13px;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    padding: 35px 0;
+    text-align: center;
+    color: #64748b;
+    font-size: 12px;
+}
+
+footer p + p {
+    margin-top: 5px;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media (max-width: 650px) {
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .hero {
+        padding: 50px 0 35px;
+    }
+
+    .workspace {
+        padding: 20px;
+    }
+
+    .soap-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .action-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+    }
+}

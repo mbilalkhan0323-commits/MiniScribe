@@ -1,5 +1,6 @@
 
 from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
 from app.extract import extract_soap_note
@@ -11,6 +12,18 @@ app = FastAPI(
     title="MiniScribe API",
     description="Synthetic medical transcript to SOAP note and ICD-10 candidates.",
     version="1.0.0",
+)
+
+# Allow the local frontend to communicate with the backend
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://127.0.0.1:5500",
+        "http://localhost:5500",
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 
